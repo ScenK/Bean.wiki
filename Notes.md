@@ -17,6 +17,8 @@ conversation history out of the coding harness itself. Bean's take: don't
 archive every thread — **distill** the ones worth keeping.
 
 ## Two-way notes
+<img width="572" height="679" alt="Screenshot 2026-07-17 at 11 16 51 AM" src="https://github.com/user-attachments/assets/66379644-eda4-4710-a72e-5aef7db66808" />
+<img width="1080" height="763" alt="Screenshot 2026-07-17 at 11 15 27 AM" src="https://github.com/user-attachments/assets/94d07640-0a96-46c9-a7d6-85d3681a4459" />
 
 A note is a **versioned, saved distillation** of a conversation, not a raw
 transcript:
