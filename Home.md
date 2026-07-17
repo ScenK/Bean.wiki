@@ -1,5 +1,10 @@
 # Bean — Design & Concepts
 
+<div align="center">
+  <img src="[docs/icon.png](https://github.com/ScenK/Bean/blob/main/docs/icon.png?raw=true)" alt="Bean app icon" width="128" height="128" />
+  <blockquote>I'll do whatever I can suggest; if not, the task is delegated to an external agent.</blockquote>
+</div>
+
 Bean is an LSUIElement menu-bar agent app (Electron, built via
 `electron-builder`'s `--mac` target) that orchestrates real coding agents. Talk
 to it anywhere (desktop, Discord, Teams, etc.), and Bean proposes a run you
