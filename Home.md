@@ -1,1 +1,36 @@
-Welcome to the Bean wiki!
+# Bean — Design & Concepts
+
+Bean is an LSUIElement menu-bar agent app (Electron, built via
+`electron-builder`'s `--mac` target) that orchestrates real coding agents. Talk
+to it anywhere (desktop, Discord, Teams, etc.), and Bean proposes a run you
+review and confirm before anything executes.
+
+These pages capture Bean's **design intent and core concepts** — the *why* behind
+the architecture, meant to outlive any single implementation detail.
+
+## Pages
+
+- **[Design Philosophy](Design-Philosophy)** — the two-brain split (mini
+  orchestration model + delegated coding harness), why Bean stays out of
+  auth/MCP/CLI/permission territory that harnesses already own, and the
+  delegation (proposal) card.
+- **[Skills](Skills)** — built-in + custom skills, why the catalog lives in
+  Bean instead of the project or harness (skill pollution), and the two skill
+  targets (`chat` vs `terminal`).
+- **[Notes](Notes)** — Bean's answer to chat archives: two-way, versioned
+  notes you save a conversation into and later bring back, instead of a
+  scrollable thread history.
+- **[Routines](Routines)** — scheduled and to-do-driven pipelines where each
+  step picks its own harness/skill/model, context chains between steps, and
+  results land back in your chat sinks.
+- **[Persona & Memory](Persona-and-Memory)** — tune Bean's name and tone, and
+  why memory is extracted explicitly and confirmed by you, never saved
+  silently.
+- **[ChatOps](ChatOps)** — Discord & Teams surfaces: delegation with
+  attribution, ambient channel listening, and a resettable sliding-window
+  context.
+- **[Desktop App](Desktop-App)** — why Electron, the menu-bar/desktop-pet
+  experience, drag-a-URL delegation, headed terminal handoff, and full UIs
+  instead of a TUI.
+
+*More pages coming as this is a multi-session effort.*
