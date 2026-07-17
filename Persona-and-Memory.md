@@ -3,7 +3,10 @@
 > Who Bean is, how it talks, and what it remembers — all tunable, and nothing
 > remembered without you seeing it first.
 
+
 ## Persona: who Bean is
+
+<img width="468" height="599" alt="Screenshot 2026-07-17 at 11 19 48 AM" src="https://github.com/user-attachments/assets/06f6c732-5eb2-4a2e-ac71-ef6f6e3e0c5c" />
 
 Bean's persona is deliberately small: a **name** and a set of **style
 tags** (defaults: `Bean`, "Warm", "Concise", "Direct"). Those tags compose
@@ -15,6 +18,8 @@ and the persona panel reshapes tone across every surface — desktop chat,
 Discord, Teams — without touching a single skill or prompt.
 
 ## Memory: explicit, never silent
+
+<img width="568" height="682" alt="Screenshot 2026-07-17 at 11 19 23 AM" src="https://github.com/user-attachments/assets/84914d6a-abe2-4092-804d-b2853a9980ca" />
 
 Bean also remembers things about you — stable preferences, working style,
 durable facts about a project or the people/bots you work with. This is what
