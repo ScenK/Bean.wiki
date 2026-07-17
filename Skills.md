@@ -4,7 +4,7 @@
 > delegated harness can draw from — solving skill pollution instead of
 > pushing it down to the project or harness level.
 
-<img width="1122" height="832" alt="Screenshot 2026-07-17 at 11 32 44 AM" src="https://github.com/user-attachments/assets/62daef9d-1cb0-4fb0-9dd7-1e3bea16ead9" />
+<img width="850" height="630" alt="Screenshot 2026-07-17 at 11 32 44 AM" src="https://github.com/user-attachments/assets/62daef9d-1cb0-4fb0-9dd7-1e3bea16ead9" />
 
 
 ## Built-in + customizable
