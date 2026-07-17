@@ -4,8 +4,7 @@
 > menu-bar presence instead of a window you have to manage, and full desktop
 > UIs for everything a TUI usually makes you fight with.
 
-
-<img width="1000" height="847" alt="Screenshot 2026-07-17 at 11 12 01 AM" src="https://github.com/user-attachments/assets/4747edd0-952e-445a-87c0-f1af36dae6e7" />
+<img width="296" height="440" alt="Screenshot 2026-07-17 at 11 33 29 AM" src="https://github.com/user-attachments/assets/a1357dc6-8068-4099-9e0f-07adaf78395a" />
 
 
 ## Why Electron
