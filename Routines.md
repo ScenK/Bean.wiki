@@ -10,10 +10,9 @@ Once a plan is fixed — a set of steps, a schedule — the execution side can b
 handed off entirely and delivered reliably by the harness, without you in the
 loop for each run. Routines are what make that handoff real for Bean.
 
-## Two kinds of routine
-
 <img width="800" height="908" alt="Screenshot 2026-07-17 at 11 29 01 AM" src="https://github.com/user-attachments/assets/173efbdc-9ec8-4fc3-9359-f701cab8134a" />
 
+## Two kinds of routine
 
 - **Fixed routine** — runs on a schedule you set (cron-style), no other input
   needed.
