@@ -1,7 +1,7 @@
 # Bean — Design & Concepts
 
 <div align="center">
-  <img src="[docs/icon.png](https://github.com/ScenK/Bean/blob/main/docs/icon.png?raw=true)" alt="Bean app icon" width="128" height="128" />
+  <img src="https://github.com/ScenK/Bean/blob/main/docs/icon.png?raw=true" alt="Bean app icon" width="128" height="128" />
   <blockquote>I'll do whatever I can suggest; if not, the task is delegated to an external agent.</blockquote>
 </div>
 
