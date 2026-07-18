@@ -1,0 +1,26 @@
+# Adding Models
+
+Bean's model picker per provider comes from `.bean/clis.json` in the repo, a list of
+`{ "provider": "...", "models": [...] }` entries. Users can override this without touching the
+repo by dropping their own `~/.bean/clis.json` — a user entry for a given `provider` fully
+replaces that provider's default model list (not merged). Model strings pass straight to that
+CLI's `--model` flag, no validation against a real model registry.
+
+## Example
+
+```json
+[
+  { "provider": "claude", "models": ["sonnet", "opus", "haiku", "my-custom-alias"] },
+  { "provider": "opencode", "models": ["github-copilot/gpt-5.5"] }
+]
+```
+
+## Note
+
+Only `opencode` and `claude` providers are supported today. Providers are still code (fixed
+launch/delegate logic per CLI) — only their model lists are configurable. Any other
+`provider` value in `clis.json` is silently ignored, no error. PRs welcome to make this
+better (e.g. surfacing unknown providers, supporting more CLIs).
+
+See [`core/src/config.ts`](../packages/core/src/config.ts) and
+[`core/src/cli-models.ts`](../packages/core/src/cli-models.ts) for the loader.
