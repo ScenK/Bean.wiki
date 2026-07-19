@@ -48,6 +48,36 @@ rather than accumulating indefinitely. When you want a clean slate instead
 of waiting for the window to roll over, tag Bean with **`/new`** to explicitly
 reset the conversation.
 
+## Live Sessions
+
+A live session binds a channel to one long-lived, permissions-bypassed
+`claude` process — a real chat-bridged pairing session, not a one-shot
+delegate.
+
+- **Start it** with `/live-session <prompt>` — Bean posts a proposal card to
+  pick the project/model, edit the prompt, then Start/Cancel. Nothing spawns
+  until you tap Start.
+- **While it's running**, every message you send in that channel goes
+  straight to the agent as its next turn, bypassing Bean's normal routing —
+  it's a real back-and-forth with the running process, not another
+  converse() call. The agent's output streams back into the channel,
+  batched and edited into place every ~1.5s (rather than a flood of
+  messages), with a duration/cost footer after each turn.
+- **One session per channel, and one per project** — starting a second live
+  session (or a delegate run) against a project already bound to a channel
+  is refused, so two agents never get loose in the same working directory.
+- **It ends** via `/stop`, 30 minutes of inactivity (idle auto-stop), or a
+  crash — either way Bean posts an end notice to the channel.
+- Permissions are **deliberately bypassed** (`--dangerously-skip-permissions`)
+  for the whole session — that's the tradeoff for a fluid back-and-forth
+  instead of a confirm-per-tool-call session.
+
+**Discord + Claude CLI only, today.** The `/live-session` command only
+registers when `claude` is detected on `PATH` — it speaks claude's
+stream-json turn protocol, which `opencode` has no equivalent for yet. Teams
+support is stubbed out (untested, out of scope for now). PRs welcome for
+Teams and other-CLI live session support.
+
 ## Commands
 
 Most of ChatOps is just talking to Bean — but a few explicit commands work
@@ -58,17 +88,11 @@ the same as typed text or as a slash command:
 | `/new` | `/new` | Clears this conversation's context and starts fresh. Also fences off older channel chatter so it can't leak back in. |
 | `/cancel` | `/cancel` | Cancels any in-flight background run(s)/delegates for this conversation. |
 | `/stop` | `/stop` | Stops the live session currently bound to this channel. |
-| `/live-session <prompt>` | `/live-session investigate the auth bug` | Proposes a chat-bridged live coding session — a running `claude` agent you converse with turn by turn. Posts a card to pick project/CLI/model and edit the prompt before Start. |
+| `/live-session <prompt>` | `/live-session investigate the auth bug` | Starts a live session — see [Live Sessions](#live-sessions) above. |
 
 While a live session is bound to a channel, everything you type goes straight
 to the running agent instead of through Bean's usual routing — `/stop` is the
 only command still recognized in that state.
-
-**Live sessions are Discord + Claude CLI only, today.** The slash command only
-registers when `claude` is detected on `PATH` — it speaks claude's
-stream-json turn protocol, which `opencode` has no equivalent for yet. Teams
-support is stubbed out (untested, out of scope for now). PRs welcome for
-Teams and other-CLI live session support.
 
 ## Why this design
 
