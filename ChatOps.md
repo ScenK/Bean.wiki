@@ -50,33 +50,16 @@ reset the conversation.
 
 ## Live Sessions
 
-A live session binds a channel to one long-lived, permissions-bypassed
-`claude` process — a real chat-bridged pairing session, not a one-shot
-delegate.
+`/live-session <prompt>` binds a channel to one long-lived, permissions-bypassed
+`claude` process for a real chat-bridged pairing session, not a one-shot
+delegate. Starting posts a proposal card (project/model, editable prompt) —
+nothing spawns until you tap Start. Once running, every message you send goes
+straight to the agent as its next turn, bypassing Bean's normal routing, with
+output streamed back into the channel. It ends via `/stop`, 30 minutes idle,
+or a crash. Only one session per channel and per project at a time.
 
-- **Start it** with `/live-session <prompt>` — Bean posts a proposal card to
-  pick the project/model, edit the prompt, then Start/Cancel. Nothing spawns
-  until you tap Start.
-- **While it's running**, every message you send in that channel goes
-  straight to the agent as its next turn, bypassing Bean's normal routing —
-  it's a real back-and-forth with the running process, not another
-  converse() call. The agent's output streams back into the channel,
-  batched and edited into place every ~1.5s (rather than a flood of
-  messages), with a duration/cost footer after each turn.
-- **One session per channel, and one per project** — starting a second live
-  session (or a delegate run) against a project already bound to a channel
-  is refused, so two agents never get loose in the same working directory.
-- **It ends** via `/stop`, 30 minutes of inactivity (idle auto-stop), or a
-  crash — either way Bean posts an end notice to the channel.
-- Permissions are **deliberately bypassed** (`--dangerously-skip-permissions`)
-  for the whole session — that's the tradeoff for a fluid back-and-forth
-  instead of a confirm-per-tool-call session.
-
-**Discord + Claude CLI only, today.** The `/live-session` command only
-registers when `claude` is detected on `PATH` — it speaks claude's
-stream-json turn protocol, which `opencode` has no equivalent for yet. Teams
-support is stubbed out (untested, out of scope for now). PRs welcome for
-Teams and other-CLI live session support.
+**Discord + Claude CLI only, today** — `claude`'s stream-json protocol has no
+`opencode` equivalent yet, and Teams support is stubbed out. PRs welcome.
 
 ## Commands
 
