@@ -48,6 +48,22 @@ rather than accumulating indefinitely. When you want a clean slate instead
 of waiting for the window to roll over, tag Bean with **`/new`** to explicitly
 reset the conversation.
 
+## Commands
+
+Most of ChatOps is just talking to Bean — but a few explicit commands work
+the same as text or as a Discord slash command:
+
+| Command | Usage | What it does |
+|---|---|---|
+| `/new` | `/new` | Clears this conversation's context and starts fresh. Also fences off older channel chatter so it can't leak back in. |
+| `cancel` | `cancel` | Cancels any in-flight background run(s)/delegates for this conversation. |
+| `stop` | `stop` | Stops the live session currently bound to this channel. |
+| `/live-session <prompt>` | `/live-session investigate the auth bug` | Proposes a chat-bridged live coding session — a running `claude` agent you converse with turn by turn. Posts a card to pick project/CLI/model and edit the prompt before Start. Only available when live sessions are enabled and `claude` is on `PATH`. |
+
+While a live session is bound to a channel, everything you type goes straight
+to the running agent instead of through Bean's usual routing — `stop` is the
+only command still recognized in that state.
+
 ## Why this design
 
 Bean-over-ChatOps isn't a stripped-down bot with a few slash commands. It's
