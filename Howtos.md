@@ -11,7 +11,8 @@ CLI's `--model` flag, no validation against a real model registry.
 ```json
 [
   { "provider": "claude", "models": ["sonnet", "opus", "haiku", "my-custom-alias"] },
-  { "provider": "opencode", "models": ["github-copilot/gpt-5.5"] }
+  { "provider": "opencode", "models": ["github-copilot/gpt-5.5"] },
+  { "provider": "codex", "models": ["gpt-5.6-sol", "gpt-5.6-terra", "gpt-5.6-luna"] }
 ]
 ```
 
