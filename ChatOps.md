@@ -50,16 +50,25 @@ reset the conversation.
 
 ## Live Sessions
 
-`/live-session <prompt>` binds a channel to one long-lived, permissions-bypassed
+A live session binds a conversation to one long-lived, permissions-bypassed
 `claude` process for a real chat-bridged pairing session, not a one-shot
-delegate. Starting posts a proposal card (project/model, editable prompt) —
-nothing spawns until you tap Start. Once running, every message you send goes
+delegate. Start it by asking Bean ("start a live session on the auth bug") or,
+where the surface offers it, the `/live-session <prompt>` command. Either way
+Bean posts a proposal card (project/model, editable prompt) — nothing spawns
+until you tap **Start**. Once running, every message in that conversation goes
 straight to the agent as its next turn, bypassing Bean's normal routing, with
-output streamed back into the channel. It ends via `/stop`, 30 minutes idle,
-or a crash. Only one session per channel and per project at a time.
+output streamed back into the thread. It ends via `stop`, 30 minutes idle, or a
+crash. Only one session per conversation and per project at a time.
 
-**Discord + Claude CLI only, today** — `claude`'s stream-json protocol has no
-`opencode` equivalent yet, and Teams support is stubbed out. PRs welcome.
+**Who can steer.** Sessions default to **restricted** — only the person who
+started it drives, plus anyone they add with `+driver @name` (`-driver @name`
+to remove). Flip a session to **war-room** mode and anyone in the conversation
+can send the agent turns. A live session is its own authorization boundary: in
+a bound conversation the steering messages don't need to `@mention` Bean.
+
+**Both surfaces, Claude CLI only.** Live sessions run on **Discord and Teams**,
+in a group/channel or a 1:1 chat. They're `claude`-specific — `claude`'s
+stream-json protocol has no `opencode` or `codex` equivalent yet.
 
 ## Commands
 
@@ -70,12 +79,13 @@ the same as typed text or as a slash command:
 |---|---|---|
 | `/new` | `/new` | Clears this conversation's context and starts fresh. Also fences off older channel chatter so it can't leak back in. |
 | `/cancel` | `/cancel` | Cancels any in-flight background run(s)/delegates for this conversation. |
-| `/stop` | `/stop` | Stops the live session currently bound to this channel. |
+| `stop` | `stop` | Stops the live session currently bound to this conversation. |
 | `/live-session <prompt>` | `/live-session investigate the auth bug` | Starts a live session — see [Live Sessions](#live-sessions) above. |
 
-While a live session is bound to a channel, everything you type goes straight
-to the running agent instead of through Bean's usual routing — `/stop` is the
-only command still recognized in that state.
+While a live session is bound to a conversation, everything you type goes
+straight to the running agent instead of through Bean's usual routing —
+`stop` (plus `+driver`/`-driver` for the starter) is what's still recognized
+in that state.
 
 ## Why this design
 
