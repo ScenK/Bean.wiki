@@ -17,7 +17,7 @@ CLI's `--model` flag, no validation against a real model registry.
 
 ## Note
 
-Only `opencode` and `claude` providers are supported today. Providers are still code (fixed
+`opencode`, `claude code`, and `codex` providers are supported today. Providers are still code (fixed
 launch/delegate logic per CLI) — only their model lists are configurable. Any other
 `provider` value in `clis.json` is silently ignored, no error. 
 
