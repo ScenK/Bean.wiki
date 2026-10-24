@@ -36,7 +36,7 @@ a black box.
 
 ## Real UIs, not a TUI
 
-Projects, notes, skills, routines, persona, and chat all get their own
+Projects, notes, skills, sprouts, persona, and chat all get their own
 **desktop UI** — find them, edit them, define new ones, from windows built
 for the job. That's a deliberate contrast with the TUI most agent harnesses
 settle for: a UI you can actually see and click through beats a terminal

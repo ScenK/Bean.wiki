@@ -41,7 +41,7 @@ Bean does the opposite:
   reusable, not everything that was said.
 
 Same rule applies everywhere Bean can propose something (notes, skills,
-routines, delegated runs): **propose, show a card, you confirm.** Memory is
+sprouts, delegated runs): **propose, show a card, you confirm.** Memory is
 no exception — transparency over convenience.
 
 ---
