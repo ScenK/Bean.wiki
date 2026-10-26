@@ -6,9 +6,6 @@
 
 ## Two surfaces, one brain
 
-<img width="475" height="272" alt="Screenshot 2026-07-17 at 10 56 48 AM" src="https://github.com/user-attachments/assets/fb42de1b-fd51-4459-928e-694036995ad3" />
-
-
 Bean ships two ChatOps bots today: **Discord** and **Teams**. Each is added
 like a normal bot — to a DM or dropped into a team/channel chat — but neither
 is a separate product. They're thin surfaces wired to the same core brain as

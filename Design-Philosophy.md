@@ -10,9 +10,6 @@ Bean deliberately separates **deciding** from **doing**.
 
 ### The spirit — Bean's orchestration brain
 
-
-<img width="617" height="953" alt="Screenshot 2026-07-17 at 11 02 11 AM" src="https://github.com/user-attachments/assets/5282dea7-d90a-4c34-ba89-60533e8bc2e0" />
-
 A small, fast model (today `gpt-5-mini`-class) is the always-on brain behind
 every conversation. It reads your message, the persona, the skills/projects
 catalog, and memories, and decides *what* should happen — which skill, which
@@ -36,6 +33,7 @@ a headless agent:
 
 - **OpenCode** — for multi-model flexibility.
 - **Claude Code** — for popularity and ecosystem reach.
+- **Codex** — another proven harness, selectable per run.
 - *(more harnesses as they prove out)*
 
 When a task needs real work, Bean's spirit proposes a *delegate run* and hands
@@ -71,18 +69,18 @@ compete with OpenClaw or Hermes on owning the whole stack — it competes on
 
 ## The delegation (proposal) card
 
-
-
 Bean's second signature idea: **nothing runs blind.**
 
 <img width="663" height="644" alt="Screenshot 2026-07-17 at 11 00 58 AM" src="https://github.com/user-attachments/assets/80fd2939-33b9-4bf4-92fb-0c4be038e7e2" />
+
+_Screenshot — the UI may have changed since._
 
 Wherever you talk to Bean — desktop chat, Discord, Teams, etc. — a proposed run
 is surfaced as a **delegation card** before anything executes. The card makes every
 choice explicit and editable:
 
 - **Prompt** — the exact instruction being sent.
-- **Harness** — which coding agent (OpenCode / Claude Code) will run it.
+- **Harness** — which coding agent (OpenCode / Claude Code / Codex) will run it.
 - **Model** — which model the harness will use.
 - **Skill & project** — the context the run is scoped to.
 

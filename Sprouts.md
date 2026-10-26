@@ -10,15 +10,18 @@ Once a plan is fixed — a set of steps, a schedule — the execution side can b
 handed off entirely and delivered reliably by the harness, without you in the
 loop for each run. Sprouts are what make that handoff real for Bean.
 
-<img width="840" height="908" alt="Screenshot 2026-07-17 at 11 29 01 AM" src="https://github.com/user-attachments/assets/173efbdc-9ec8-4fc3-9359-f701cab8134a" />
-
-## Two kinds of sprout
+## Three ways to start a sprout
 
 - **Fixed sprout** — runs on a schedule you set (cron-style), no other input
   needed.
 - **To-do driven sprout** — you feed it a running list of to-do items instead
   of a fixed instruction. Each pending to-do runs the sprout's whole step
   pipeline, once per item.
+- **Watch sprout** — instead of a clock, it polls a feed or a command's output
+  and fires on each *new* item. The check itself calls no model (cheap and
+  predictable); new items either just notify you or are queued as to-dos for the
+  pipeline. Watches aren't time-accurate — anything that must run at a set
+  time is a scheduled sprout.
 
 The to-do-driven kind is built for a specific shape of work: **queue during
 the day, execute at night.** Drop to-dos into the list while you're working,
@@ -29,7 +32,9 @@ babysitting execution.
 
 A sprout is a **pipeline of steps**, and each step can pick its own coding
 harness, skill, and model — one step on Claude Code with a review skill, the
-next on OpenCode with a different model, etc.
+next on OpenCode with a different model, etc. Steps come in three kinds:
+**delegate** (a coding harness does the work), **chat** (Bean's own brain, no
+harness), and **command** (a plain shell check — no model, exit 0 is a pass).
 
 Steps aren't independent: **context carries forward** from one step to the
 next, so a pipeline can build on its own prior output rather than each step
@@ -37,11 +42,38 @@ starting cold. For a to-do-driven sprout, that chaining is scoped **per
 to-do** — one item's steps build on each other, but never leak into the next
 item's run.
 
+## Gates, branches, and loops
+
+```mermaid
+flowchart LR
+  T[Trigger: cron / watch / to-do] --> I[Implement]
+  I --> R[Review]
+  R -- VERDICT: PASS --> S[Sinks: chat, note, notification]
+  R -- FAIL, rounds left --> I
+  R -- FAIL, out of rounds --> N[Needs attention]
+```
+
+A pipeline doesn't have to run straight through. A step can end with a
+**PASS/FAIL verdict** that stops the run, jumps to an earlier step (a bounded
+loop — implement, review, fix, review again), or sends it elsewhere; a step
+can also **pick one of several paths** by name, and a few steps can run
+**alongside** each other in parallel. A later delegate step can also
+**continue** an earlier step's agent session instead of starting cold. The
+verdict is matched strictly, so an ambiguous answer fails rather than
+silently passing — an unattended run should stop and ask for you, not guess.
+
 ## Status goes back to you
 
 Whether a sprout succeeds or fails, its outcome is delivered to the sinks
 you've wired up for it — a chat channel, a saved note, a desktop notification.
-You don't have to open Bean and check; the result comes to you.
+You don't have to open Bean and check; the result comes to you. A run that
+stopped on a failed gate is flagged as needing you rather than as a plain
+failure. The **Dashboard** is the read side: every sprout's runs as one
+newest-first stream, each opening into a step-by-step timeline.
+
+A built-in **retro** step can review recent runs and draft improvements to the
+skills they used. Those land as proposals in the Skills panel — you approve (or
+undo) each one; Bean never rewrites a skill on its own.
 
 *Nighty elfs, working at night — you harvest what they made while you were
 asleep.*

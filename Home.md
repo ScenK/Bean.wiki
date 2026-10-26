@@ -25,12 +25,13 @@ the architecture, meant to outlive any single implementation detail.
 - **[Notes](Notes)** — Bean's answer to chat archives: two-way, versioned
   notes you save a conversation into and later bring back, instead of a
   scrollable thread history.
-- **[Sprouts](Sprouts)** — scheduled and to-do-driven pipelines where each
-  step picks its own harness/skill/model, context chains between steps, and
-  results land back in your chat sinks.
+- **[Sprouts](Sprouts)** — scheduled, to-do-driven, and watch-triggered
+  pipelines where each step picks its own harness/skill/model, context chains
+  between steps, PASS/FAIL gates branch or loop, and results land back in your
+  chat sinks.
 - **[Persona & Memory](Persona-and-Memory)** — tune Bean's name and tone, and
-  why memory is extracted explicitly and confirmed by you, never saved
-  silently.
+  why memory is extracted from what you typed, shown to you, and undoable
+  — never saved silently.
 - **[ChatOps](ChatOps)** — Discord & Teams surfaces: delegation with
   attribution, ambient channel listening, and a resettable sliding-window
   context.

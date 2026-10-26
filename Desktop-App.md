@@ -6,6 +6,7 @@
 
 <img width="296" height="440" alt="Screenshot 2026-07-17 at 11 33 29 AM" src="https://github.com/user-attachments/assets/a1357dc6-8068-4099-9e0f-07adaf78395a" />
 
+_Screenshot — the UI may have changed since._
 
 ## Why Electron
 
