@@ -37,6 +37,26 @@ Once you do tag it, that ambient backlog becomes fair game for anything Bean
 can do: summarize the discussion, save a note, remember something explicitly
 mentioned, or kick off a delegated run — all from inside the channel.
 
+### Chatty mode: chiming in unprompted
+
+A channel can opt in to **chatty mode** (`chatty on`, admins/owner only; off by
+default, and never in DMs). Then Bean may reply to un-addressed chatter — but
+like a good colleague, it waits for a lull in the conversation first rather
+than talking over people, and it is free to stay silent when it has nothing
+worth adding. Silence is the default outcome, not a failure.
+
+The brakes are built in so it never becomes noise: a cooldown between
+chime-ins, a daily cap, short replies only, and no tools or web search — just
+Bean's persona and shared (non-private) memory plus the recent chatter. Any
+message that addresses Bean cancels a pending chime-in, and so does a live
+session starting. On Discord a chime-in replies in the same channel or thread;
+on Teams it replies in the same thread.
+
+Anyone can quiet it: **`mute [duration]`** silences chime-ins for a while
+(default 30 min, 1 min–24 h), **`unmute`** lifts it early. Because the mute is
+a social control for the room, it works only as a whole message and always means
+the chime-in mute in a channel — never the Mac's volume.
+
 ## Context: a sliding window, resettable on demand
 
 Channel conversations don't grow forever. Context is a **time- and
@@ -78,6 +98,8 @@ the same as typed text or as a slash command:
 | `/cancel` | `/cancel` | Cancels any in-flight background run(s)/delegates for this conversation. |
 | `stop` | `stop` | Stops the live session currently bound to this conversation. |
 | `/live-session <prompt>` | `/live-session investigate the auth bug` | Starts a live session — see [Live Sessions](#live-sessions) above. |
+| `chatty on\|off\|status` | `chatty on` | Opts this channel in or out of chiming in (on/off: admins/owner only). See [Chatty mode](#chatty-mode-chiming-in-unprompted). |
+| `mute [duration]` / `unmute` | `mute 1h` | Quiets chime-ins for a while, or lifts it. Anyone can use it. |
 
 While a live session is bound to a conversation, everything you type goes
 straight to the running agent instead of through Bean's usual routing —
