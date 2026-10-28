@@ -28,8 +28,9 @@ Bean.
 ## Ambient awareness, opt-in participation
 
 Bean listens to channel chatter even when nobody's tagged it — kept as
-**ambient context**, not acted on. It only takes a turn when explicitly
-addressed: a DM, an `@mention`, or a reply to one of its own messages. That
+**ambient context**, not acted on. By default it only takes a turn when
+explicitly addressed: a DM, an `@mention`, or a reply to one of its own
+messages (channels can opt in to [chiming in](#chatty-mode-chiming-in-unprompted)). That
 untagged history is what lets a later mention feel like Bean was paying
 attention all along, without Bean butting into every message.
 
