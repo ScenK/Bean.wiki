@@ -25,20 +25,27 @@ But *how* it remembers is the deliberate part. Other harnesses often extract
 memory implicitly, in the background, with no visibility into what got kept.
 Bean keeps the extraction explicit and the result on display:
 
-- When you close a chat (or ask it to remember something directly), Bean runs
-  an **explicit extraction pass** over that conversation. Closing never waits
-  on it. In Discord and Teams Bean remembers only when you ask, and replies
-  with a **Forget** button.
-- Whatever it kept surfaces as a bubble on the avatar, and Persona lists it
-  under **Just remembered** with a one-tap **Undo** for that whole batch. A
-  confirm card on every close would be friction; a visible receipt you can
-  reverse keeps the control.
-- Only what *you typed* can be remembered. Bean's own replies, delegate
-  output, and channel chatter are never evidence, and each fact must quote
-  your words — so text from elsewhere can't smuggle itself into memory.
+- After each message you type, and again when you close a chat, Bean runs an
+  **explicit extraction pass** over the conversation (you can also ask it to
+  remember something directly). Closing never waits on it, and a turn already
+  captured isn't saved twice. In Discord and Teams the same pass runs
+  automatically: in a **DM**, facts are saved private to the speaker; in a
+  **channel or thread**, Bean waits for a lull, then saves household facts from
+  what members said. Each save comes with a **Forget** button (DMs), or a quiet
+  🧠 reaction on Discord. `memory off` in a channel (admins) stops channel
+  capture.
+- Whatever it kept shows as a **Memory updated** receipt in the chat with a
+  one-tap **Undo**, and Persona lists it under **Just remembered**. A confirm
+  card on every turn would be friction; a visible receipt you can reverse keeps
+  the control. Persona's memory list is searchable, shows when each fact was
+  saved, and marks private ones with a 🔒.
+- Only what *the speaker said* can be remembered. Bean's own replies, delegate
+  output, audio transcripts, and forwarded or quoted text are never evidence,
+  and each fact must quote a member's own words — so text from elsewhere can't
+  smuggle itself into memory. Guests never trigger capture.
 - A fact can be tagged to a specific project, or left global to you. In a
   shared chat, a fact saved in a DM stays private to that person; channel
-  facts are shared.
+  facts are shared and carry the speaker's name (`Alice: …`).
 - Small talk, one-off task details, and anything already remembered are
   filtered out — the bar is durable and reusable, not everything that was
   said. A background pass occasionally consolidates duplicates, also undoable.
