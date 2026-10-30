@@ -24,7 +24,7 @@ the architecture, meant to outlive any single implementation detail.
   targets (`chat` vs `terminal`).
 - **[Notes](Notes)** — Bean's answer to chat archives: two-way, versioned
   notes you save a conversation into and later bring back, instead of a
-  scrollable thread history.
+  permanent thread archive (chat history is short-lived).
 - **[Sprouts](Sprouts)** — scheduled, to-do-driven, and watch-triggered
   pipelines where each step picks its own harness/skill/model, context chains
   between steps, PASS/FAIL gates branch or loop, and results land back in your
@@ -36,7 +36,7 @@ the architecture, meant to outlive any single implementation detail.
   attribution, ambient channel listening, and a resettable sliding-window
   context.
 - **[Desktop App](Desktop-App)** — why Electron, the menu-bar/desktop-pet
-  experience, drag-a-URL delegation, headed terminal handoff, and full UIs
-  instead of a TUI.
+  experience, drag-a-URL delegation, headed terminal handoff, the chat window
+  (slash commands, live agent mode, history), and full UIs instead of a TUI.
 
 *More pages coming as this is a multi-session effort.*

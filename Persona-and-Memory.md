@@ -49,7 +49,8 @@ Bean keeps the extraction explicit and the result on display:
 - Small talk, one-off task details, and anything already remembered are
   filtered out — the bar is durable and reusable, not everything that was
   said. A background pass occasionally consolidates duplicates, also undoable.
-- Prefer none of it? An **incognito** toggle makes a chat write nothing, and
+- Prefer none of it? An **incognito** toggle makes a chat write nothing (no memory, no saved
+  history — turning it on also deletes what was already saved), and
   automatic memory can be switched off in Settings (explicit "remember this"
   still works).
 

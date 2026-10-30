@@ -6,15 +6,17 @@
 
 ## The problem
 
-Bean's chat is a **single thread** — there's no history browser, no list of
-past conversations to reopen. Most agent products solve "chat archive" by
-keeping every past thread around and letting you scroll back into any of
-them.
+Most agent products solve "chat archive" by keeping every past thread around
+forever and letting you scroll back into any of them. That invites carrying
+stale context forward.
 
-Bean deliberately doesn't do that. Chat archives are useful, but they also
-invite carrying stale context forward, and most harnesses already split
-conversation history out of the coding harness itself. Bean's take: don't
-archive every thread — **distill** the ones worth keeping.
+Bean's desktop chat does keep a **short-lived history**: each chat is saved as
+you go, listed in a sidebar, and pruned after 90 days. Restored chats are
+read-only context — pending cards expire, in-flight work shows as
+interrupted, images are dropped — and an **incognito** chat is never saved.
+That's a convenience for picking a recent thread back up, not an archive.
+Bean's take for anything worth keeping long-term: don't archive every thread —
+**distill** the ones that matter.
 
 ## Two-way notes
 

@@ -88,8 +88,10 @@ can send the agent turns. A live session is its own authorization boundary: in
 a bound conversation the steering messages don't need to `@mention` Bean.
 
 **Both surfaces, Claude CLI only.** Live sessions run on **Discord and Teams**,
-in a group/channel or a 1:1 chat. They're `claude`-specific — `claude`'s
-stream-json protocol has no `opencode` or `codex` equivalent yet.
+in a group/channel or a 1:1 chat. Over ChatOps they're `claude`-specific —
+`claude`'s stream-json protocol has no `opencode` or `codex` equivalent
+there. The [desktop chat](Desktop-App#the-chat-window) hosts its own live
+sessions and supports all three CLIs.
 
 ## Commands
 

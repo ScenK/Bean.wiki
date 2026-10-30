@@ -35,6 +35,32 @@ terminal. You keep working in that terminal exactly like you would running
 the CLI yourself — Bean hands off the task, it doesn't hide the tool behind
 a black box.
 
+## The chat window
+
+The desktop chat is where Bean's pieces meet:
+
+- **Slash commands.** Typing `/` opens a menu that runs a chat skill, a
+  sprout, or a terminal skill (as a tracked delegate run) straight from the
+  composer — no confirm card, because you typed the command yourself. A bare
+  `/name` resolves agents, then skills, then sprouts; `/skill:` and `/sprout:`
+  pick the kind when names collide.
+- **Agent mode.** `/claude`, `/codex`, `/opencode` (or the chip next to the
+  composer) hand the chat to a **live agent session**: the same
+  permissions-bypassed, long-lived CLI process as ChatOps
+  [live sessions](ChatOps#live-sessions), but for all three coding CLIs. Recent
+  chat is handed over as context, the agent streams back into the thread, and
+  `/bean` or **End** returns to Bean. Bean may also *offer* the hand-off when a
+  task looks hands-on; it only starts on your tap. Because a live agent is
+  its own authorization boundary, sessions are stopped when the window closes
+  or the app quits, and the CLI keeps its own transcript — Bean's memory never
+  sees what was said to it.
+- **Continue live.** A finished delegate card, or an ended live session, can
+  be resumed in the CLI's own session instead of starting over.
+- **History.** Chats are saved as you go and listed in a sidebar (new chat,
+  switch, delete; 90-day retention; incognito never saves). Switching closes
+  and reopens the window so close-time memory and the stop-running-work check
+  still run. See [Notes](Notes) for why this isn't a permanent archive.
+
 ## Real UIs, not a TUI
 
 Projects, notes, skills, sprouts, persona, and chat all get their own
