@@ -65,8 +65,13 @@ silently passing — an unattended run should stop and ask for you, not guess.
 ## Status goes back to you
 
 Whether a sprout succeeds or fails, its outcome is delivered to the sinks
-you've wired up for it — a chat channel, a saved note, a desktop notification.
-You don't have to open Bean and check; the result comes to you. A run that
+you've wired up for it — chat (a DM plus any number of channels or
+conversations per transport), a saved note, a desktop notification. You don't
+have to open Bean and check; the result comes to you. If every-run chat posts
+get noisy, a sprout can post to chat **only when a run needs you** — failed
+and needs-attention runs still post, while the note, notification and run
+history keep every run. (Notify-only watches ignore the rule, since they'd
+otherwise be silenced entirely.) A run that
 stopped on a failed gate is flagged as needing you rather than as a plain
 failure. The **Dashboard** is the read side: every sprout's runs as one
 newest-first stream, each opening into a step-by-step timeline.

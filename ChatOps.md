@@ -17,7 +17,9 @@ surface doesn't mean re-teaching Bean anything.
 From a channel, ChatOps isn't limited to talking with Bean's brain — it can
 kick off real delegated work. Before anything runs, Bean shows the same
 **proposal (delegation) card** it would in the desktop app: no blind
-execution just because the surface changed.
+execution just because the surface changed. The card lets you pick the project
+right there — or **no project** (a scratch workspace) — so you don't have to
+rewrite the request to change where it runs.
 
 Once a delegate run finishes, its result comes back with a **tail** —
 attribution for who ran the job and what it did. In a shared channel, that
