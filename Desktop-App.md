@@ -55,11 +55,24 @@ The desktop chat is where Bean's pieces meet:
   or the app quits, and the CLI keeps its own transcript — Bean's memory never
   sees what was said to it.
 - **Continue live.** A finished delegate card, or an ended live session, can
-  be resumed in the CLI's own session instead of starting over.
+  be resumed in the CLI's own session instead of starting over. The same goes
+  for an ended ChatOps live session synced into the sidebar: the desk reopens
+  it and the thread sees it reopen.
 - **History.** Chats are saved as you go and listed in a sidebar (new chat,
-  switch, delete; 90-day retention; incognito never saves). Switching closes
-  and reopens the window so close-time memory and the stop-running-work check
-  still run. See [Notes](Notes) for why this isn't a permanent archive.
+  switch, delete; 90-day retention; incognito never saves). Switching swaps
+  chats in place; a chat with work in flight (a request, delegate or live
+  session) stays loaded but hidden and keeps running, with a spinner while
+  busy and an unread dot when something lands. Idle hidden chats are dropped
+  at a later switch, and closing the window counts work across all chats
+  before stopping it. See [Notes](Notes) for why this isn't a permanent
+  archive.
+- **ChatOps conversations.** Your Discord and Teams conversations also show
+  up in the sidebar (badged by surface) so you can read the transcript and
+  type a turn at the desk. The turn goes through the bot, which posts it in
+  the thread and answers there: the desk is another way into the same
+  [ChatOps](ChatOps) conversation, not a separate chat. These chats aren't
+  saved to desktop history or memory, and are read-only while the bot isn't
+  running.
 
 ## Real UIs, not a TUI
 

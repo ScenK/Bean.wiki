@@ -80,6 +80,11 @@ until you tap **Start**. Once running, every message in that conversation goes
 straight to the agent as its next turn, bypassing Bean's normal routing, with
 output streamed back into the thread. It ends via `stop`, 30 minutes idle, or a
 crash. Only one session per conversation and per project at a time.
+A typed or picked `/live-session` at the top level of a Discord channel opens
+a thread for the session, and a second `/live-session` inside a running one is
+refused rather than restarting it. An ended session can be reopened from the
+[desktop chat](Desktop-App#the-chat-window), which resumes the recorded CLI
+session in restricted mode.
 
 **Who can steer.** Sessions default to **restricted** — only the person who
 started it drives, plus anyone they add with `+driver @name` (`-driver @name`
