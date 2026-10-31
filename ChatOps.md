@@ -76,7 +76,9 @@ A live session binds a conversation to one long-lived, permissions-bypassed
 delegate. Start it by asking Bean ("start a live session on the auth bug") or,
 where the surface offers it, the `/live-session <prompt>` command. Either way
 Bean posts a proposal card (project/model, editable prompt) — nothing spawns
-until you tap **Start**. Once running, every message in that conversation goes
+until you tap **Start**. The card pre-fills
+project, CLI, model and skill from your last **Start**, so you don't re-pick them
+each time (anything you state in chat wins). Once running, every message in that conversation goes
 straight to the agent as its next turn, bypassing Bean's normal routing, with
 output streamed back into the thread. It ends via `stop`, 30 minutes idle, or a
 crash. Only one session per conversation and per project at a time.
