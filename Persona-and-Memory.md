@@ -39,6 +39,11 @@ Bean keeps the extraction explicit and the result on display:
   card on every turn would be friction; a visible receipt you can reverse keeps
   the control. Persona's memory list is searchable, shows when each fact was
   saved, and marks private ones with a 🔒.
+- Asking Bean to forget something works the same way, in any phrasing or
+  language: a tiny intent check decides whether you really asked to remember or
+  forget, so a stray word can't delete anything. The receipt lists only what was
+  actually deleted (a **Forgot** row with **Undo**), and a fact you just forgot
+  isn't re-saved when the chat closes.
 - Only what *the speaker said* can be remembered. Bean's own replies, delegate
   output, audio transcripts, and forwarded or quoted text are never evidence,
   and each fact must quote a member's own words — so text from elsewhere can't
