@@ -83,6 +83,9 @@ The desktop chat is where Bean's pieces meet:
   [ChatOps](ChatOps) conversation, not a separate chat. These chats aren't
   saved to desktop history or memory, and are read-only while the bot isn't
   running.
+  When someone resets the conversation with `/new`, the earlier history stays
+  in the sidebar as an archived, read-only entry (never Continue live, even
+  with the bot running) and the current chat starts fresh.
 
 ## Real UIs, not a TUI
 

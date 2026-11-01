@@ -69,7 +69,9 @@ Channel conversations don't grow forever. Context is a **time- and
 length-bounded sliding window** — old context ages out or gets condensed
 rather than accumulating indefinitely. When you want a clean slate instead
 of waiting for the window to roll over, tag Bean with **`/new`** to explicitly
-reset the conversation.
+reset the conversation. In a conversation that also shows in the desktop
+sidebar, `/new` archives the old history there instead of deleting it, so
+what was said stays readable.
 
 ## Live Sessions
 
