@@ -39,9 +39,14 @@ a black box.
 
 The desktop chat is where Bean's pieces meet:
 
-- **Slash commands.** Typing `/` opens a menu that runs a chat skill, a
-  sprout, or a terminal skill (as a tracked delegate run) straight from the
-  composer — no confirm card, because you typed the command yourself. A bare
+- **Slash commands.** Typing `/` opens a menu that lists every skill (skills
+  first, then sprouts and agent switches) and runs a chat skill or a sprout
+  straight from the composer — no confirm card, because you typed the command
+  yourself. A terminal skill instead opens a **pending delegate card**, since
+  a coding agent needs choices Bean shouldn't guess: the card lets you pick
+  the project (or a scratch workspace), the CLI, and the model, and it runs
+  exactly the CLI shown. Press Enter again to start it. A skill linked to no
+  project defaults to scratch, not whichever project is listed first. A bare
   `/name` resolves agents, then skills, then sprouts; `/skill:` and `/sprout:`
   pick the kind when names collide.
 - **Agent mode.** `/claude`, `/codex`, `/opencode` (or the chip next to the
