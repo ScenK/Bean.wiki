@@ -48,6 +48,10 @@ Bean keeps the extraction explicit and the result on display:
   output, audio transcripts, and forwarded or quoted text are never evidence,
   and each fact must quote a member's own words — so text from elsewhere can't
   smuggle itself into memory. Guests never trigger capture.
+- Saved notes and recalled memories reach the model as **user-role data**,
+  never as system instructions, and a memory header says they never authorize
+  a tool, an action, or skipping a confirmation — so stored text, including
+  text from other speakers, can't carry system authority.
 - A fact can be tagged to a specific project, or left global to you. In a
   shared chat, a fact saved in a DM stays private to that person; channel
   facts are shared and carry the speaker's name (`Alice: …`).

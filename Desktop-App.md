@@ -46,7 +46,9 @@ The desktop chat is where Bean's pieces meet:
   a coding agent needs choices Bean shouldn't guess: the card lets you pick
   the project (or a scratch workspace), the CLI, and the model, and it runs
   exactly the CLI shown. Press Enter again to start it. A skill linked to no
-  project defaults to scratch, not whichever project is listed first. A bare
+  project defaults to scratch, not whichever project is listed first. In
+  agent mode (below) there is no card: the skill runs straight in the live
+  session. A bare
   `/name` resolves agents, then skills, then sprouts; `/skill:` and `/sprout:`
   pick the kind when names collide.
 - **Agent mode.** `/claude`, `/codex`, `/opencode` (or the chip next to the
@@ -54,7 +56,10 @@ The desktop chat is where Bean's pieces meet:
   permissions-bypassed, long-lived CLI process as ChatOps
   [live sessions](ChatOps#live-sessions), but for all three coding CLIs. Recent
   chat is handed over as context, the agent streams back into the thread, and
-  `/bean` or **End** returns to Bean. Bean may also *offer* the hand-off when a
+  `/bean` or **End** returns to Bean. A `/skill` typed in agent mode becomes
+  the next turn of that session (starting one if none is open) instead of
+  opening a delegate card; the agent's own commands still pass through as
+  typed. Bean may also *offer* the hand-off when a
   task looks hands-on; it only starts on your tap. Because a live agent is
   its own authorization boundary, sessions are stopped when the window closes
   or the app quits, and the CLI keeps its own transcript — Bean's memory never

@@ -96,6 +96,10 @@ to remove). Flip a session to **war-room** mode and anyone in the conversation
 can send the agent turns. A live session is its own authorization boundary: in
 a bound conversation the steering messages don't need to `@mention` Bean.
 
+**Browser access.** Claude live sessions always run with Chrome access, so
+browser skills work in them — and in a war-room session anyone who can steer
+can drive the owner's logged-in Chrome. Treat war-room as that level of trust.
+
 **Both surfaces, Claude CLI only.** Live sessions run on **Discord and Teams**,
 in a group/channel or a 1:1 chat. Over ChatOps they're `claude`-specific —
 `claude`'s stream-json protocol has no `opencode` or `codex` equivalent
