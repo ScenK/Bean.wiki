@@ -59,7 +59,10 @@ The desktop chat is where Bean's pieces meet:
   `/bean` or **End** returns to Bean. A `/skill` typed in agent mode becomes
   the next turn of that session (starting one if none is open) instead of
   opening a delegate card; the agent's own commands still pass through as
-  typed. Bean may also *offer* the hand-off when a
+  typed. The chip also picks the project and the model (from the CLI's
+  model list; locked while a session runs), and each agent remembers its last
+  picks — the model is shared with ChatOps, so a choice on one surface becomes
+  the default on the other. Bean may also *offer* the hand-off when a
   task looks hands-on; it only starts on your tap. Because a live agent is
   its own authorization boundary, sessions are stopped when the window closes
   or the app quits, and the CLI keeps its own transcript — Bean's memory never
