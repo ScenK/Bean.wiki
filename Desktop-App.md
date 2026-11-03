@@ -67,6 +67,10 @@ The desktop chat is where Bean's pieces meet:
   its own authorization boundary, sessions are stopped when the window closes
   or the app quits, and the CLI keeps its own transcript — Bean's memory never
   sees what was said to it.
+  Images work here too: a dropped, pasted, or dragged image becomes an
+  `[Image #N]` label in the composer, and the agent gets the file's path (all
+  three CLIs read images that way). The thread and saved history keep only the
+  label, never the path.
 - **Continue live.** A finished delegate card, or an ended live session, can
   be resumed in the CLI's own session instead of starting over. The same goes
   for an ended ChatOps live session synced into the sidebar: the desk reopens
@@ -75,7 +79,10 @@ The desktop chat is where Bean's pieces meet:
   switch, delete; 90-day retention; incognito never saves). Switching swaps
   chats in place; a chat with work in flight (a request, delegate or live
   session) stays loaded but hidden and keeps running, with a spinner while
-  busy and an unread dot when something lands. Idle hidden chats are dropped
+  busy and an unread dot when something lands. A chat with an open agent
+  session also carries a quiet green bar, so a bar *without* a spinner means
+  the agent is waiting for you; clicking its task bubble on the avatar jumps
+  to that chat. Idle hidden chats are dropped
   at a later switch, and closing the window counts work across all chats
   before stopping it. See [Notes](Notes) for why this isn't a permanent
   archive.
