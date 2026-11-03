@@ -30,7 +30,7 @@ Bean keeps the extraction explicit and the result on display:
   remember something directly). Closing never waits on it, and a turn already
   captured isn't saved twice. In Discord and Teams the same pass runs
   automatically: in a **DM**, facts are saved private to the speaker; in a
-  **channel or thread**, Bean waits for a lull, then saves household facts from
+  **channel or thread**, Bean waits for a lull, then saves facts for everyone from
   what members said. Each save comes with a **Forget** button (DMs), or a quiet
   🧠 reaction on Discord. `memory off` in a channel (admins) stops channel
   capture.

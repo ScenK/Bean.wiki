@@ -39,7 +39,7 @@ attention all along, without Bean butting into every message.
 Once you do tag it, that ambient backlog becomes fair game for anything Bean
 can do: summarize the discussion, save a note, remember something explicitly
 mentioned, or kick off a delegated run — all from inside the channel. Separately,
-Bean can [learn household facts](Persona-and-Memory#memory-automatic-but-visible-and-undoable)
+Bean can [learn facts for everyone in the chat](Persona-and-Memory#memory-automatic-but-visible-and-undoable)
 from that chatter on its own, after a lull, and quietly; `memory off` in a
 channel turns that off.
 
