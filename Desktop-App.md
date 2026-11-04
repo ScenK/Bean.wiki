@@ -56,7 +56,9 @@ The desktop chat is where Bean's pieces meet:
   permissions-bypassed, long-lived CLI process as ChatOps
   [live sessions](ChatOps#live-sessions), but for all three coding CLIs. Recent
   chat is handed over as context, the agent streams back into the thread, and
-  `/bean` or **End** returns to Bean. A `/skill` typed in agent mode becomes
+  `/bean` or **End** returns to Bean. Like ChatOps, the thread shows the agent's
+  prose and tucks tool-call lines into a collapsed steps tail, so progress
+  messages stay readable after the turn ends. A `/skill` typed in agent mode becomes
   the next turn of that session (starting one if none is open) instead of
   opening a delegate card; the agent's own commands still pass through as
   typed. The chip also picks the project and the model (from the CLI's

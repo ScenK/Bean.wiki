@@ -84,9 +84,9 @@ until you tap **Start**. The card pre-fills
 project, CLI, model and skill from your last **Start**, so you don't re-pick them
 each time (anything you state in chat wins). Once running, every message in that conversation goes
 straight to the agent as its next turn, bypassing Bean's normal routing, with
-output streamed back into the thread — on Discord as prose only, one message per
-agent message with tool-call lines hidden (the same for delegate cards), so the
-channel reads like a conversation, not a log. It ends via `stop`, 30 minutes idle, or a
+output streamed back into the thread — on Discord and Teams as prose only, one
+message per agent message with tool-call lines hidden (the same for delegate
+cards), so the channel reads like a conversation, not a log. It ends via `stop`, 30 minutes idle, or a
 crash. Only one session per conversation and per project at a time.
 A typed or picked `/live-session` at the top level of a Discord channel opens
 a thread for the session, and a second `/live-session` inside a running one is
