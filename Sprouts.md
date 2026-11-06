@@ -80,6 +80,16 @@ A built-in **retro** step can review recent runs and draft improvements to the
 skills they used. Those land as proposals in the Skills panel — you approve (or
 undo) each one; Bean never rewrites a skill on its own.
 
+## Stopping a run
+
+An unattended run still needs an off switch. You can **stop** a running sprout
+from its bubble on the avatar or from the Sprouts panel; it cancels that
+sprout's live runs and leaves every other sprout alone. The in-flight step is
+killed, the run is recorded as failed ("Stopped by you at step N") with a
+resume footer, and nothing is delivered to sinks. Pending to-dos stay queued
+rather than being discarded, so disable the sprout if you want the queue held.
+A stop can't be undone by a gate's jump-back loop — stopping means stopping.
+
 *Nighty elfs, working at night — you harvest what they made while you were
 asleep.*
 
