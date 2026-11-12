@@ -17,7 +17,9 @@ Discord, Teams — without touching a single skill or prompt.
 ## Memory: automatic, but visible and undoable
 
 Bean also remembers things about you — stable preferences, working style,
-durable facts about a project or the people/bots you work with. This is what
+facts about a project or the people/bots you work with, and what you're
+working on now: current work, decisions, commitments, deadlines and plans
+(saved as **Follow-ups**). This is what
 lets Bean get more useful over time instead of starting cold every
 conversation: **the more Bean knows you, the better it can help.**
 
@@ -55,9 +57,14 @@ Bean keeps the extraction explicit and the result on display:
 - A fact can be tagged to a specific project, or left global to you. In a
   shared chat, a fact saved in a DM stays private to that person; channel
   facts are shared and carry the speaker's name (`Alice: …`).
-- Small talk, one-off task details, and anything already remembered are
-  filtered out — the bar is durable and reusable, not everything that was
-  said. A background pass occasionally consolidates duplicates, also undoable.
+- Small talk, step-by-step task instructions, and anything already remembered
+  are filtered out — the bar is what helps Bean follow your work over weeks,
+  not everything that was said. A background pass occasionally consolidates
+  duplicates and drops follow-ups that have gone stale, also undoable.
+- Talking to a live agent counts too: what *you* typed to it can be remembered
+  when the chat closes, while the agent's own output is only background
+  context, never a source. In a Discord/Teams live session the owner's
+  steering is captured privately to the owner; a co-driver's never is.
 - Prefer none of it? An **incognito** toggle makes a chat write nothing (no memory, no saved
   history — turning it on also deletes what was already saved), and
   automatic memory can be switched off in Settings (explicit "remember this"
