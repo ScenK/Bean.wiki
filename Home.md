@@ -35,6 +35,9 @@ the architecture, meant to outlive any single implementation detail.
 - **[ChatOps](ChatOps)** — Discord & Teams surfaces: delegation with
   attribution, ambient channel listening, and a resettable sliding-window
   context.
+- **[Core & Shell](Headless-Core)** — why Bean splits into a core (data,
+  scheduler, bots, agent runs) and a shell, how a headless `bean-core` runs
+  anywhere, and the SSH-only door a desktop shell attaches through.
 - **[Desktop App](Desktop-App)** — why Electron, the menu-bar/desktop-pet
   experience, drag-a-URL delegation, headed terminal handoff, the chat window
   (slash commands, live agent mode, history), and full UIs instead of a TUI.

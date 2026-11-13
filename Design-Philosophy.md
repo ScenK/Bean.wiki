@@ -38,7 +38,9 @@ a headless agent:
 
 When a task needs real work, Bean's spirit proposes a *delegate run* and hands
 it to one of these harnesses. That's where the actual reasoning, code, and tool
-use happen.
+use happen. Commits and PRs a delegate makes are attributed to Bean, not to your
+git identity, so it's clear who wrote them; you can change that name and email
+in Settings.
 
 ## Why stay out of the harness's job
 

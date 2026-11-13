@@ -109,9 +109,10 @@ menu you have to learn.
 
 ## macOS today, more later
 
-Bean is **macOS-only** right now. Being Electron-based means the door to
-other platforms is architecturally open — it's a matter of packaging and
-platform-specific polish, not a rewrite. **PRs welcome.**
+The full local app is **macOS-only**: Electron keeps the door open, but only the
+Mac build runs its own core. A **Windows** shell exists too, remote-only: it has
+no local core and always attaches to a [`bean-core`](Headless-Core) over SSH.
+**PRs welcome** for more.
 
 ---
 
