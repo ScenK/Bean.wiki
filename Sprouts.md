@@ -71,7 +71,12 @@ have to open Bean and check; the result comes to you. If every-run chat posts
 get noisy, a sprout can post to chat **only when a run needs you** — failed
 and needs-attention runs still post, while the note, notification and run
 history keep every run. (Notify-only watches ignore the rule, since they'd
-otherwise be silenced entirely.) A run that
+otherwise be silenced entirely.) In chat, a successful
+run's result is told as a short first-person brief in the persona's voice, with
+every link, code block and number kept; if the brief can't be trusted it falls
+back to the plain digest, and a sink can be set to always post the digest
+verbatim. The run record, note and notification always keep the digest itself,
+so the audit trail never depends on a rewrite. A run that
 stopped on a failed gate is flagged as needing you rather than as a plain
 failure. The **Dashboard** is the read side: every sprout's runs as one
 newest-first stream, each opening into a step-by-step timeline.

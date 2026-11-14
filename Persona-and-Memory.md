@@ -54,6 +54,10 @@ Bean keeps the extraction explicit and the result on display:
   never as system instructions, and a memory header says they never authorize
   a tool, an action, or skipping a confirmation — so stored text, including
   text from other speakers, can't carry system authority.
+- A fragment can be unreadable on its own ("only in staging after deploys"), so
+  a saved fact may carry a short **context label** — a topic built from words in
+  the conversation, shown on recall as `[re: …]` and marked as a topic note, not
+  your words. A label that doesn't check out is dropped and the fact is still saved.
 - A fact can be tagged to a specific project, or left global to you. In a
   shared chat, a fact saved in a DM stays private to that person; channel
   facts are shared and carry the speaker's name (`Alice: …`).
