@@ -90,9 +90,10 @@ cards), so the channel reads like a conversation, not a log. It ends via `stop`,
 crash. Only one session per conversation and per project at a time.
 A typed or picked `/live-session` at the top level of a Discord channel opens
 a thread for the session, and a second `/live-session` inside a running one is
-refused rather than restarting it. An ended session can be reopened from the
-[desktop chat](Desktop-App#the-chat-window), which resumes the recorded CLI
-session in restricted mode.
+refused rather than restarting it. An ended session can be reopened by the
+owner with `continue` in its thread, or from the
+[desktop chat](Desktop-App#the-chat-window); both resume the recorded CLI
+session in restricted mode, never a fresh one.
 
 **Who can steer.** Sessions default to **restricted** — only the person who
 started it drives, plus anyone they add with `+driver @name` (`-driver @name`
@@ -120,6 +121,7 @@ the same as typed text or as a slash command:
 | `/new` | `/new` | Clears this conversation's context and starts fresh. Also fences off older channel chatter so it can't leak back in. |
 | `/cancel` | `/cancel` | Cancels any in-flight background run(s)/delegates for this conversation. |
 | `stop` | `stop` | Stops the live session currently bound to this conversation. |
+| `continue` | `/continue` | Reopens this conversation's ended live session (owner only), picking up where it left off on your next message. Typed `continue` counts as a command only where a live session is bound; elsewhere it's an ordinary message. A slash pick is Discord-only. |
 | `/live-session <prompt>` | `/live-session investigate the auth bug` | Starts a live session — see [Live Sessions](#live-sessions) above. |
 | `chatty on\|off\|status` | `chatty on` | Opts this channel in or out of chiming in (on/off: admins/owner only). See [Chatty mode](#chatty-mode-chiming-in-unprompted). |
 | `mute [duration]` / `unmute` | `mute 1h` | Quiets chime-ins for a while, or lifts it. Anyone can use it. |
