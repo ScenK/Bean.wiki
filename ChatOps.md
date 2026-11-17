@@ -124,6 +124,7 @@ the same as typed text or as a slash command:
 | `continue` | `/continue` | Reopens this conversation's ended live session (owner only), picking up where it left off on your next message. Typed `continue` counts as a command only where a live session is bound; elsewhere it's an ordinary message. A slash pick is Discord-only. |
 | `/live-session <prompt>` | `/live-session investigate the auth bug` | Starts a live session — see [Live Sessions](#live-sessions) above. |
 | `chatty on\|off\|status` | `chatty on` | Opts this channel in or out of chiming in (on/off: admins/owner only). See [Chatty mode](#chatty-mode-chiming-in-unprompted). |
+| `away on [reason]` / `away off` / `away status` | `away on at the dentist` | Owner only, in a real DM: marks you away on this surface (Discord and Teams are tracked separately). No model call; anyone else gets a fixed reply that doesn't reveal the state. While on, your replies on that surface end with a one-line reminder. Typed only, no slash command. |
 | `mute [duration]` / `unmute` | `mute 1h` | Quiets chime-ins for a while, or lifts it. Anyone can use it. |
 
 While a live session is bound to a conversation, everything you type goes
