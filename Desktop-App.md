@@ -27,6 +27,11 @@ screen, and **dragging a URL from your browser onto it** kicks off a
 skill-based delegation immediately — no window to open first, no form to
 fill in.
 
+When you've marked yourself [away](ChatOps) on a chat surface, the avatar
+shows a small moon pill per surface (`D` Discord, `T` Teams), so the state is
+visible without opening the tray or asking in a DM. It reflects the local
+core only.
+
 ## Delegation, headed
 
 Desktop delegation is different from ChatOps delegation: it launches a
