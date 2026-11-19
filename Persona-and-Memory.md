@@ -27,15 +27,18 @@ But *how* it remembers is the deliberate part. Other harnesses often extract
 memory implicitly, in the background, with no visibility into what got kept.
 Bean keeps the extraction explicit and the result on display:
 
-- After each message you type, and again when you close a chat, Bean runs an
-  **explicit extraction pass** over the conversation (you can also ask it to
-  remember something directly). Closing never waits on it, and a turn already
-  captured isn't saved twice. In Discord and Teams the same pass runs
-  automatically: in a **DM**, facts are saved private to the speaker; in a
-  **channel or thread**, Bean waits for a lull, then saves facts for everyone from
-  what members said. Each save comes with a **Forget** button (DMs), or a quiet
-  🧠 reaction on Discord. `memory off` in a channel (admins) stops channel
-  capture.
+- Bean reviews a conversation as one **episode**, not message by message: after
+  a chat has been quiet for about 10 minutes, or sooner when you switch away,
+  close it or quit (you can also ask it to remember something directly).
+  Closing never waits on it, and lines already reviewed aren't saved twice.
+  One model call reads the whole exchange and writes each memory in Bean's own
+  words, as a self-contained sentence. In Discord and Teams the same pass runs
+  automatically: in a **DM**, facts are saved private to the speaker (per
+  turn, since the reply context is gone by the time a lull fires); in a
+  **channel or thread**, Bean waits for a lull, then saves facts for everyone
+  from what members said. Each save comes with a **Forget** button (DMs), or a
+  quiet 🧠 reaction on Discord. `memory off` in a channel (admins) stops
+  channel capture.
 - Whatever it kept shows as a **Memory updated** receipt in the chat with a
   one-tap **Undo**, and Persona lists it under **Just remembered**. A confirm
   card on every turn would be friction; a visible receipt you can reverse keeps
@@ -46,28 +49,29 @@ Bean keeps the extraction explicit and the result on display:
   forget, so a stray word can't delete anything. The receipt lists only what was
   actually deleted (a **Forgot** row with **Undo**), and a fact you just forgot
   isn't re-saved when the chat closes.
-- Only what *the speaker said* can be remembered. Bean's own replies, delegate
-  output, audio transcripts, and forwarded or quoted text are never evidence,
-  and each fact must quote a member's own words — so text from elsewhere can't
-  smuggle itself into memory. Guests never trigger capture.
+- Why synthesis instead of quoting: a single quoted sentence turns into
+  fragments ("Done.", "OK"), and can't hold a correction turned into a rule, or
+  a plan one person proposed and another accepted. Bean sees every speaker, so
+  an "OK" lands next to what it agreed to. The bar is whether it would change
+  how Bean helps next week, in another conversation; most episodes save nothing.
+  Plans and deadlines carry an **expiry**, so they stop being recalled once
+  they've passed. Credentials are redacted and override-shaped text is
+  refused. Guests never trigger capture.
 - Saved notes and recalled memories reach the model as **user-role data**,
   never as system instructions, and a memory header says they never authorize
   a tool, an action, or skipping a confirmation — so stored text, including
   text from other speakers, can't carry system authority.
-- A fragment can be unreadable on its own ("only in staging after deploys"), so
-  a saved fact may carry a short **context label** — a topic built from words in
-  the conversation, shown on recall as `[re: …]` and marked as a topic note, not
-  your words. A label that doesn't check out is dropped and the fact is still saved.
 - A fact can be tagged to a specific project, or left global to you. In a
-  shared chat, a fact saved in a DM stays private to that person; channel
-  facts are shared and carry the speaker's name (`Alice: …`).
+  shared chat, a fact saved in a DM stays private to that person. Channel facts
+  are shared inside that channel and on the owner's own surfaces, but not
+  recalled in other channels or a member's DM — an owner's "OK" to a colleague
+  shouldn't resurface elsewhere.
 - Small talk, step-by-step task instructions, and anything already remembered
   are filtered out — the bar is what helps Bean follow your work over weeks,
   not everything that was said. A background pass occasionally consolidates
   duplicates and drops follow-ups that have gone stale, also undoable.
 - Talking to a live agent counts too: what *you* typed to it can be remembered
-  when the chat closes, while the agent's own output is only background
-  context, never a source. In a Discord/Teams live session the owner's
+  when the chat closes. In a Discord/Teams live session the owner's
   steering is captured privately to the owner; a co-driver's never is.
 - Prefer none of it? An **incognito** toggle makes a chat write nothing (no memory, no saved
   history — turning it on also deletes what was already saved), and

@@ -30,7 +30,7 @@ the architecture, meant to outlive any single implementation detail.
   between steps, PASS/FAIL gates branch or loop, and results land back in your
   chat sinks.
 - **[Persona & Memory](Persona-and-Memory)** — tune Bean's name and tone, and
-  why memory is extracted from what you typed, shown to you, and undoable
+  why memory is written per conversation, shown to you, and undoable
   — never saved silently.
 - **[ChatOps](ChatOps)** — Discord & Teams surfaces: delegation with
   attribution, ambient channel listening, and a resettable sliding-window
