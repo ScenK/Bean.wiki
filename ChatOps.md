@@ -37,8 +37,10 @@ untagged history is what lets a later mention feel like Bean was paying
 attention all along, without Bean butting into every message.
 
 Once you do tag it, that ambient backlog becomes fair game for anything Bean
-can do: summarize the discussion, save a note, remember something explicitly
-mentioned, or kick off a delegated run — all from inside the channel. Separately,
+can do: summarize the discussion, remember something explicitly mentioned, or
+kick off a delegated run — all from inside the channel. [Notes](Notes) are the
+exception: they have no per-note owner, so only the owner can save, find or
+archive them on Discord and Teams. Separately,
 Bean can [learn facts for everyone in the chat](Persona-and-Memory#memory-automatic-but-visible-and-undoable)
 from that chatter on its own, after a lull, and quietly; `memory off` in a
 channel turns that off.

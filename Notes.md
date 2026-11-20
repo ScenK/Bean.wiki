@@ -28,7 +28,12 @@ transcript:
   confirm before anything is written.
 - **Bring back** — later, when you want to keep working on that idea, you
   link the saved note back into a new conversation. Its content seeds the
-  chat so Bean picks up the thread with full context.
+  chat so Bean picks up the thread with full context. **Continue in chat**
+  always opens a fresh chat, so it never lands in a conversation that was
+  about something else. **Add to current chat** is the deliberate alternative:
+  it puts the note into the chat on screen and sends it to whoever is
+  actively handling that chat — the live agent session in agent mode, Bean
+  otherwise (including once the agent session has ended).
 - **Versioned** — continuing a note and saving again updates it in place: a
   new version, with the prior version kept in history. The note evolves
   instead of forking into duplicates.
@@ -51,7 +56,8 @@ Notes aren't tied to the desktop chat window. Since Bean's core logic is
 shared across all its surfaces, a note can be saved from — and continued
 in — the **built-in chat** or **any external chatops** (Discord, Teams,
 etc.). Start a conversation on Discord, save it as a note, then continue it
-from the desktop app (or vice versa).
+from the desktop app (or vice versa). On chatops, notes are owner-only: they
+aren't scoped per person, so no one else in a channel can read or change them.
 
 ---
 
