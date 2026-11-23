@@ -54,6 +54,16 @@ Bean keeps the extraction explicit and the result on display:
   a plan one person proposed and another accepted. Bean sees every speaker, so
   an "OK" lands next to what it agreed to. The bar is whether it would change
   how Bean helps next week, in another conversation; most episodes save nothing.
+- Each memory carries a **kind**: preference, decision, moment or plan (no kind
+  means a plain fact). Decisions and moments are kept on purpose, the way an
+  attentive assistant's notebook would: it lets Bean say "last time you chose
+  …", or remember that a milestone was a good day and how you felt about it. A
+  decision stays tied to what it was about ("for triage, you chose …") rather
+  than becoming a general rule. Recall shows the day Bean *noted* a decision or
+  moment and tells the model to say so, because a decision may have changed
+  since. The background pass only merges memories of the same kind, replaces a
+  decision only when a later one supersedes it, never drops a moment, and
+  refuses a merge that would grow into a long document.
   Plans and deadlines carry an **expiry**, so they stop being recalled once
   they've passed. Credentials are redacted and override-shaped text is
   refused. Guests never trigger capture.
