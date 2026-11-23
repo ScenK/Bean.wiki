@@ -2,9 +2,11 @@
 
 Bean's model picker per provider comes from `.bean/clis.json` in the repo, a list of
 `{ "provider": "...", "models": [...] }` entries. Users can override this without touching the
-repo by dropping their own `~/.bean/clis.json` — a user entry for a given `provider` fully
-replaces that provider's default model list (not merged). Model strings pass straight to that
-CLI's `--model` flag, no validation against a real model registry.
+repo by dropping their own `~/.bean/clis.json`. A user entry with `models` fully replaces that
+provider's default list; an entry with `add` / `hide` instead edits the default list, so the
+provider keeps receiving the models each release ships. Bean reloads the file while running — no
+restart. Model strings pass straight to that CLI's `--model` flag, no validation against a real
+model registry.
 
 ## Example
 
@@ -14,6 +16,12 @@ CLI's `--model` flag, no validation against a real model registry.
   { "provider": "opencode", "models": ["github-copilot/gpt-5.5"] },
   { "provider": "codex", "models": ["gpt-5.6-sol", "gpt-5.6-terra", "gpt-5.6-luna"] }
 ]
+```
+
+Incremental form — keep the defaults, add one model, hide another:
+
+```json
+[{ "provider": "codex", "add": ["gpt-6.1-sol"], "hide": ["gpt-6-luna"] }]
 ```
 
 ## Note
