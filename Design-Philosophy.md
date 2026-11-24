@@ -34,6 +34,8 @@ a headless agent:
 - **OpenCode** — for multi-model flexibility.
 - **Claude Code** — for popularity and ecosystem reach.
 - **Codex** — another proven harness, selectable per run.
+- **Antigravity (`agy`)** — Google's CLI, for Gemini models; it runs in Terminal
+  launches and delegate runs, but not as a live session or a read-only (plan) run.
 - *(more harnesses as they prove out)*
 
 When a task needs real work, Bean's spirit proposes a *delegate run* and hands

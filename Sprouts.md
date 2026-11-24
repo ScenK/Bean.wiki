@@ -76,7 +76,9 @@ run's result is told as a short first-person brief in the persona's voice, with
 every link, code block and number kept; if the brief can't be trusted it falls
 back to the plain digest, and a sink can be set to always post the digest
 verbatim. The run record, note and notification always keep the digest itself,
-so the audit trail never depends on a rewrite. A run that
+so the audit trail never depends on a rewrite. Every digest posted to chat also
+becomes chat context, so you can ask "what did that sprout say?" and Bean can
+answer. A run that
 stopped on a failed gate is flagged as needing you rather than as a plain
 failure. The **Dashboard** is the read side: every sprout's runs as one
 newest-first stream, each opening into a step-by-step timeline.
