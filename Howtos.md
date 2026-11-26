@@ -6,7 +6,8 @@ repo by dropping their own `~/.bean/clis.json`. A user entry with `models` fully
 provider's default list; an entry with `add` / `hide` instead edits the default list, so the
 provider keeps receiving the models each release ships. Bean reloads the file while running — no
 restart. Model strings pass straight to that CLI's `--model` flag, no validation against a real
-model registry.
+model registry. The first model listed is the default when nothing has been picked or remembered, so the repo
+lists each provider's models by API price, most expensive first.
 
 A model can also be an object, `{ "id": "...", "efforts": ["low", "high"], "defaultEffort": "high" }`,
 which adds a reasoning-effort choice to the picker; Bean maps the chosen effort onto that CLI's own
