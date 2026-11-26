@@ -8,6 +8,11 @@ provider keeps receiving the models each release ships. Bean reloads the file wh
 restart. Model strings pass straight to that CLI's `--model` flag, no validation against a real
 model registry.
 
+A model can also be an object, `{ "id": "...", "efforts": ["low", "high"], "defaultEffort": "high" }`,
+which adds a reasoning-effort choice to the picker; Bean maps the chosen effort onto that CLI's own
+flag. Plain strings keep working and simply offer no effort choice. For `agy`, where effort is baked
+into the model ID, `effortIds` maps each effort to the literal ID to pass.
+
 ## Example
 
 ```json
@@ -26,7 +31,7 @@ Incremental form — keep the defaults, add one model, hide another:
 
 ## Note
 
-`opencode`, `claude code`, and `codex` providers are supported today. Providers are still code (fixed
+`opencode`, `claude code`, `codex`, and `agy` providers are supported today. Providers are still code (fixed
 launch/delegate logic per CLI) — only their model lists are configurable. Any other
 `provider` value in `clis.json` is silently ignored, no error. 
 
