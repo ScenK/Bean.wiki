@@ -14,6 +14,9 @@ which adds a reasoning-effort choice to the picker; Bean maps the chosen effort 
 flag. Plain strings keep working and simply offer no effort choice. For `agy`, where effort is baked
 into the model ID, `effortIds` maps each effort to the literal ID to pass.
 
+Bean's own model gets the same choice, per chat or per sprout chat step rather than as a global setting, so one
+deep-thinking task doesn't make every other call pay for it. Left unset, the model's own default applies.
+
 ## Example
 
 ```json
