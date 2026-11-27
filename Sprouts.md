@@ -87,6 +87,22 @@ A built-in **retro** step can review recent runs and draft improvements to the
 skills they used. Those land as proposals in the Skills panel — you approve (or
 undo) each one; Bean never rewrites a skill on its own.
 
+## Answering a sprout
+
+A sprout that asks you something ("on autopay? unstar it and I'll stop
+asking") shouldn't ask again next run. Every chat post records which sprout
+produced it, so as the owner you can **reply to the post** and Bean offers a
+to-do card for that sprout carrying your answer and the post you replied to.
+The sprout's next run claims its pending answers at the start and hands them
+to its first chat or delegate step as quoted data (never to a command step, so
+an answer can't become shell input); Run now starts that run immediately. A
+sprout with no such step doesn't offer the card, and non-owners are refused —
+answers steer unattended work, so they stay with the owner.
+
+When a sprout's failure lands in a chat, Bean takes one turn to read the
+sprout and its recent runs, then offers a confirm-first fix card (Run now, a
+skill edit, or a sprout edit). It never reruns on its own.
+
 ## Stopping a run
 
 An unattended run still needs an off switch. You can **stop** a running sprout

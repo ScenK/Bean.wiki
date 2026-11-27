@@ -27,6 +27,21 @@ matters: teammates can see who delegated what, and pull that history back up
 later. Delegation stays legible even when several people are using the same
 Bean.
 
+### Bean follows through
+
+When a delegate run ends, Bean gets the agent's **full final message**, not
+just a status line, and takes a turn on it: did the job finish, finish partly,
+get blocked, or need you? It says what was done and what was skipped, so a run
+that did the real ask but tripped on one sub-task isn't reported as a flat
+failure. If the miss is recoverable, Bean may continue the same agent session
+itself, **at most twice per task**, and only inside the authorization you
+already gave when you confirmed the card; the same failure twice, a lapsed
+grant, or anything outside the task's reach (messaging other people, money,
+deleting or publishing) stops it and comes back to you as one plain question.
+It never switches skills on its own. Why: the confirm card is the permission
+boundary, so follow-through can finish the job but never widen it. The desktop
+chat does the same with a visible "following up" card and a Stop button.
+
 ## Ambient awareness, opt-in participation
 
 Bean listens to channel chatter even when nobody's tagged it — kept as
