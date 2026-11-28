@@ -83,6 +83,10 @@ stopped on a failed gate is flagged as needing you rather than as a plain
 failure. The **Dashboard** is the read side: every sprout's runs as one
 newest-first stream, each opening into a step-by-step timeline.
 
+A sprout can also be opted in to **feed Bean's brain**: its results become
+material for Bean's own check-ins (see [Seeds](Persona-and-Memory)), separate
+from whether it posts to Home.
+
 A built-in **retro** step can review recent runs and draft improvements to the
 skills they used. Those land as proposals in the Skills panel — you approve (or
 undo) each one; Bean never rewrites a skill on its own.

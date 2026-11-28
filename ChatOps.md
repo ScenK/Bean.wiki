@@ -27,6 +27,12 @@ matters: teammates can see who delegated what, and pull that history back up
 later. Delegation stays legible even when several people are using the same
 Bean.
 
+Behind that tail sits a durable **audit log** of delegate runs and live
+sessions: who asked, who confirmed, who cancelled, which skill and agent, and
+how it ended. It records metadata only — never prompts, memories, or agent
+output — and never blocks a run if writing fails. Why: a shared Bean that can
+act on someone's say-so needs a record of whose say-so it was.
+
 ### Bean follows through
 
 When a delegate run ends, Bean gets the agent's **full final message**, not
