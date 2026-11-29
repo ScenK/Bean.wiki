@@ -42,6 +42,11 @@ starting cold. For a to-do-driven sprout, that chaining is scoped **per
 to-do** — one item's steps build on each other, but never leak into the next
 item's run.
 
+A delegate step that names no model runs on its CLI's **cheapest** model, not
+the top of the list that interactive picks start from: nobody is watching an
+unattended run, and a premium default once failed every run on a usage-credit
+error. Name a model on a step only when it needs coding or long reasoning.
+
 ## Gates, branches, and loops
 
 ```mermaid

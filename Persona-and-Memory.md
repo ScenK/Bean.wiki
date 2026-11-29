@@ -36,8 +36,9 @@ Bean keeps the extraction explicit and the result on display:
   automatically: in a **DM**, facts are saved private to the speaker (per
   turn, since the reply context is gone by the time a lull fires); in a
   **channel or thread**, Bean waits for a lull, then saves facts for everyone
-  from what members said. Each save comes with a **Forget** button (DMs), or a
-  quiet 🧠 reaction on Discord. `memory off` in a channel (admins) stops
+  from what members said. A save is acknowledged lightly — one plain line in a
+  DM (no fact text, no buttons), a quiet 🧠 reaction on Discord — and to undo
+  one you just ask Bean to forget it. `memory off` in a channel (admins) stops
   channel capture.
 - Whatever it kept shows as a **Memory updated** receipt in the chat with a
   one-tap **Undo**, and Persona lists it under **Just remembered**. A confirm
