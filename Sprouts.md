@@ -89,8 +89,11 @@ failure. The **Dashboard** is the read side: every sprout's runs as one
 newest-first stream, each opening into a step-by-step timeline.
 
 A sprout can also be opted in to **feed Bean's brain**: its results become
-material for Bean's own check-ins (see [Seeds](Persona-and-Memory)), separate
-from whether it posts to Home.
+material for Bean's own check-ins (see [Seeds](Persona-and-Memory)). That is the
+only route to Home — a sprout never posts there directly, so Home stays one
+voice instead of a stream of raw reports. Inbox watching is the typical case:
+a built-in read-only email-triage skill checks threads and your sent mail so it
+doesn't raise false alarms, and Bean decides what is worth telling you.
 
 A built-in **retro** step can review recent runs and draft improvements to the
 skills they used. Those land as proposals in the Skills panel — you approve (or

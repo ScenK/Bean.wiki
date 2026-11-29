@@ -91,25 +91,31 @@ Bean keeps the extraction explicit and the result on display:
 
 ## Seeds: Bean noticing things on its own
 
-Memory is what Bean knows; **Seeds** are what Bean is *watching*. Now and then
-Bean takes a quiet look at your recent conversations, memories and the results
-of sprouts you opted in, and keeps a short list (at most ten) of things worth
-following up — a loose end, a deadline coming up, a pattern. When one is
-worth saying out loud, Bean posts a **check-in** to Home (and your DM) in its
-own voice, not as a sprout post.
+Memory is what Bean knows; **Seeds** are what Bean is *watching*. Seeds are the
+one follow-up list: Bean takes a quiet look at your recent conversations,
+memories and the results of sprouts you opted in, and keeps a short list (at
+most ten) of things worth following up — a loose end, a deadline coming up, a
+pattern. Say "keep an eye on X" or "remind me about Y" in chat and Bean plants
+the seed right away, so open-ended follow-ups live where you can see them
+instead of in a skill's private notes. When one is worth saying out loud, Bean
+posts a **check-in** to Home (and your DM) in its own voice. Home is where Bean
+speaks; sprouts don't post there themselves.
 
 The control is deliberately yours, not Bean's:
 
 - **A dial, not a switch.** Settings has a proactivity level (off, low, medium,
-  high) that caps check-ins per day, and there are never any between 10 PM and
-  7 AM. If you ignore a few in a row Bean steps itself down a notch and says
-  so; picking a level again resets that.
+  high) that sets how often Bean looks and the minimum gap between check-ins,
+  and there are never any between 10 PM and 7 AM. Bean never turns the dial
+  down on its own; ignoring check-ins changes nothing until you do.
 - **Visible and reversible.** Home shows the current Seeds; you can mark one
   done, let it go, undo, or start a chat about it. Your action always beats
   Bean's own update.
-- **Opt-in sources.** A sprout only feeds Bean's thinking if you tick "plant
-  seeds from what this finds" on it, and only your own 1:1 DM can set that —
-  a teammate's chat can't opt your sprouts in.
+- **Opt-in sources.** A sprout only feeds Bean's thinking if you tick "let Bean
+  watch what this finds" on it, and only your own 1:1 DM can set that —
+  a teammate's chat can't opt your sprouts in. A new result wakes Bean to look
+  soon after the run, and when nothing has changed it makes no model call at
+  all. Such a sprout is also handed your open Seeds, checks them with its own
+  tools, and reports back on each, so Bean settles a seed from evidence.
 - **Tool-free by design.** The check-in is a single model call with no tools
   and no web search, reading only memories that are yours or shared, and
   everything it reads arrives as data. It can notice and suggest; it can't
