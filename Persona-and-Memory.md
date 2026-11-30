@@ -121,6 +121,16 @@ The control is deliberately yours, not Bean's:
   everything it reads arrives as data. It can notice and suggest; it can't
   act. Anything that acts still goes through a card you confirm.
 
+Your **schedule** is the one thing Bean watches that is deliberately *not* a
+Seed. When a calendar-reading sprout's result lists meetings, Bean keeps them
+as timed events beside the Seeds, so a routine meeting never takes a slot on
+the follow-up list or waits on the check-in cooldown. Back-to-back meetings
+(gaps up to 15 minutes) count as one block and get one heads-up, about ten
+minutes before it starts — never for a meeting already under way, and overnight
+only for ones you've accepted. Once a day Bean can also relay today's
+schedule, and surface invitations you haven't answered. Like check-ins, these
+only tell you; nothing is accepted or declined on your behalf.
+
 Everything that *acts* — notes, skills, sprouts, delegated runs — still
 follows **propose, show a card, you confirm.** Memory is the one deliberate
 exception, because it is low-stakes, reversible, and shown to you afterward.
