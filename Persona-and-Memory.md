@@ -79,8 +79,16 @@ Bean keeps the extraction explicit and the result on display:
   shouldn't resurface elsewhere.
 - Small talk, step-by-step task instructions, and anything already remembered
   are filtered out — the bar is what helps Bean follow your work over weeks,
-  not everything that was said. A background pass occasionally consolidates
-  duplicates and drops follow-ups that have gone stale, also undoable.
+  not everything that was said. Product, workflow and team decisions are kept;
+  temporary code or PR detail (UI copy tweaks, timeouts, ticket breakdowns,
+  debugging checks) is dropped unless you explicitly ask Bean to remember it.
+  A background pass (**Dream**) applies the same boundary: it consolidates
+  duplicates, drops follow-ups that have gone stale or a clearly misfiled
+  moment, and never deletes a real decision just for being old. It runs after
+  enough new saves, when its rules have changed, or after a week without one (a
+  week-only run deletes very little). Each run is undoable from Persona, and the
+  daily digest adds a one-line "Tidied memory" summary — counts only, never the
+  deleted text.
 - Talking to a live agent counts too: what *you* typed to it can be remembered
   when the chat closes. In a Discord/Teams live session the owner's
   steering is captured privately to the owner; a co-driver's never is.
