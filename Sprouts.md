@@ -70,8 +70,9 @@ silently passing — an unattended run should stop and ask for you, not guess.
 ## Status goes back to you
 
 Whether a sprout succeeds or fails, its outcome is delivered to the sinks
-you've wired up for it — chat (a DM plus any number of channels or
-conversations per transport), a saved note, a desktop notification. You don't
+you've wired up for it — chat (any number of channels or group
+conversations per transport, never your own DM), a saved note, a desktop
+notification. You don't
 have to open Bean and check; the result comes to you. If every-run chat posts
 get noisy, a sprout can post to chat **only when a run needs you** — failed
 and needs-attention runs still post, while the note, notification and run
@@ -90,8 +91,11 @@ newest-first stream, each opening into a step-by-step timeline.
 
 A sprout can also be opted in to **feed Bean's brain**: its results become
 material for Bean's own check-ins (see [Seeds](Persona-and-Memory)). That is the
-only route to Home — a sprout never posts there directly, so Home stays one
-voice instead of a stream of raw reports. Inbox watching is the typical case:
+only route to Home — a sprout never posts there directly, and never DMs you
+directly either, so Home stays one voice instead of a stream of raw reports.
+A sprout whose sinks break this rule can't be saved until it's repaired, and an
+older one that does is flagged as needing fixing rather than delivering a
+duplicate. Inbox watching is the typical case:
 a built-in read-only email-triage skill checks threads and your sent mail so it
 doesn't raise false alarms, and Bean decides what is worth telling you.
 
