@@ -47,6 +47,12 @@ the top of the list that interactive picks start from: nobody is watching an
 unattended run, and a premium default once failed every run on a usage-credit
 error. Name a model on a step only when it needs coding or long reasoning.
 
+A delegate step can also be made a **verifier**: **plan mode** lets it only
+read (Claude or Codex), and **fresh context** hides every earlier step's
+output, memories and session from it. Together they keep a reviewer from being
+anchored on, or quietly editing, the work it is judging. Such a step can't
+continue another step's session, since that would defeat the isolation.
+
 ## Gates, branches, and loops
 
 ```mermaid
