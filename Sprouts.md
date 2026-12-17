@@ -127,6 +127,11 @@ skill edit, or a sprout edit). It never reruns on its own.
 
 ## Stopping a run
 
+A scheduled sprout whose time passed while Bean was closed is **not** run late:
+a surprise run at a random hour is worse than a missed one. At startup Bean
+moves it to its next slot and says so in Home, pointing at *Run now* if you
+want that run anyway.
+
 An unattended run still needs an off switch. You can **stop** a running sprout
 from its bubble on the avatar or from the Sprouts panel; it cancels that
 sprout's live runs and leaves every other sprout alone. The in-flight step is

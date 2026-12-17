@@ -44,24 +44,27 @@ a black box.
 
 The desktop chat is where Bean's pieces meet:
 
-- **Slash commands.** Typing `/` opens a menu that lists every skill (skills
-  first, then sprouts and agent switches) and runs a chat skill or a sprout
-  straight from the composer — no confirm card, because you typed the command
-  yourself. A terminal skill instead opens a **pending delegate card**, since
-  a coding agent needs choices Bean shouldn't guess: the card lets you pick
+- **Slash commands.** Typing `/` opens a menu that lists every skill and runs
+  a chat skill straight from the composer — no confirm card, because you typed
+  the command yourself. Sprouts aren't in the menu; ask Bean to run one. A terminal skill instead
+  opens a **pending delegate card**, since a coding agent needs choices Bean shouldn't guess: the card lets you pick
   the project (or a scratch workspace), the CLI, and the model, and it runs
   exactly the CLI shown. Press Enter again to start it. A skill linked to no
   project defaults to scratch, not whichever project is listed first. In
   agent mode (below) there is no card: the skill runs straight in the live
   session. A bare
-  `/name` resolves agents, then skills, then sprouts; `/skill:` and `/sprout:`
-  pick the kind when names collide.
-- **Agent mode.** `/claude`, `/codex`, `/opencode` (or the chip next to the
+  `/name` and `/skill:name` both pick a skill; two skills sharing a name are an
+  error, never a silent pick.
+- **Agent mode.** `@claude`, `@codex`, `@opencode` (or the chip next to the
   composer) hand the chat to a **live agent session**: the same
   permissions-bypassed, long-lived CLI process as ChatOps
   [live sessions](ChatOps#live-sessions), but for all three coding CLIs. Recent
   chat is handed over as context, the agent streams back into the thread, and
-  `/bean` or **End** returns to Bean. Like ChatOps, the thread shows the agent's
+  `@bean` or **End** returns to Bean. A leading `@agent` addresses one message
+  to that agent (`@agent /skill` runs a skill there); a mention mid-sentence is
+  just text, and two mentions are refused. Why `@`: a slash command names an
+  action, a mention names *who* you're talking to, and the user row records
+  the addressee. A typed `/claude` only hints at `@claude`. Like ChatOps, the thread shows the agent's
   prose and tucks tool-call lines into a collapsed steps tail, so progress
   messages stay readable after the turn ends. A `/skill` typed in agent mode becomes
   the next turn of that session (starting one if none is open) instead of
@@ -78,6 +81,16 @@ The desktop chat is where Bean's pieces meet:
   `[Image #N]` label in the composer, and the agent gets the file's path (all
   three CLIs read images that way). The thread and saved history keep only the
   label, never the path.
+- **Plans.** For multi-step hands-on work in a task chat, Bean can propose a
+  **plan** as a card: a short sequence of live-agent and exact shell-command
+  steps, with bounded retry loops, in one project. It's the Sprout idea
+  ([Sprouts](Sprouts)) done in front of you. The card is the grant: what you
+  approve is frozen, and only the step transitions it already lists can
+  happen, so model text never rewrites a step. A failed command or an
+  exhausted loop *pauses* on that step (resume, skip, or stop) rather than
+  failing the run, and anything you do in the chat yourself steers the plan
+  and pauses it. Plans live in memory only and expire when idle; **Save as
+  Sprout** graduates one into an on-demand sprout with the approvals dropped.
 - **Continue live.** A finished delegate card, or an ended live session, can
   be resumed in the CLI's own session instead of starting over. The same goes
   for an ended ChatOps live session synced into the sidebar: the desk reopens
