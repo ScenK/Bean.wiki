@@ -91,6 +91,11 @@ The desktop chat is where Bean's pieces meet:
   failing the run, and anything you do in the chat yourself steers the plan
   and pauses it. Plans live in memory only and expire when idle; **Save as
   Sprout** graduates one into an on-demand sprout with the approvals dropped.
+  Before proposing a plan Bean checks your existing sprouts, and a matching
+  one wins: it proposes a to-do or a sprout run instead of re-inventing the
+  steps. When you're away from the chat, a finished or failed plan or agent run
+  raises a desktop notification (never the output itself); clicking it opens
+  that chat.
 - **Continue live.** A finished delegate card, or an ended live session, can
   be resumed in the CLI's own session instead of starting over. The same goes
   for an ended ChatOps live session synced into the sidebar: the desk reopens
