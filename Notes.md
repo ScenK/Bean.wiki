@@ -15,6 +15,9 @@ you go, listed in a sidebar, and pruned after 90 days. Restored chats are
 read-only context — pending cards expire, in-flight work shows as
 interrupted, images are dropped — and an **incognito** chat is never saved.
 That's a convenience for picking a recent thread back up, not an archive.
+When you ask, Bean can keyword-search those saved chats for what was said; only
+you can, from your own desktop chat or DM, so past talk never surfaces in a
+channel.
 Bean's take for anything worth keeping long-term: don't archive every thread —
 **distill** the ones that matter.
 

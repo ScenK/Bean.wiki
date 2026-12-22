@@ -135,7 +135,8 @@ as timed events beside the Seeds, so a routine meeting never takes a slot on
 the follow-up list or waits on the check-in cooldown. Back-to-back meetings
 (gaps up to 15 minutes) count as one block and get one heads-up, about ten
 minutes before it starts — never for a meeting already under way, and overnight
-only for ones you've accepted. Once a day Bean can also relay today's
+only for ones you've accepted. In Home or your own DM you can also ask what's
+coming up, or mute one event's heads-up. Once a day Bean can also relay today's
 schedule, and surface invitations you haven't answered. Like check-ins, these
 only tell you; nothing is accepted or declined on your behalf.
 

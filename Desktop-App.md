@@ -89,7 +89,10 @@ The desktop chat is where Bean's pieces meet:
   happen, so model text never rewrites a step. A failed command or an
   exhausted loop *pauses* on that step (resume, skip, or stop) rather than
   failing the run, and anything you do in the chat yourself steers the plan
-  and pauses it. Plans live in memory only and expire when idle; **Save as
+  and pauses it. Plans live in memory only and expire when idle, saying at
+  which step. One that expired waiting for your approval can be continued from
+  there, keeping finished results but no approvals, so nothing runs until you
+  approve again. **Save as
   Sprout** graduates one into an on-demand sprout with the approvals dropped.
   Before proposing a plan Bean checks your existing sprouts, and a matching
   one wins: it proposes a to-do or a sprout run instead of re-inventing the
