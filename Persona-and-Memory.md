@@ -50,6 +50,11 @@ Bean keeps the extraction explicit and the result on display:
   forget, so a stray word can't delete anything. The receipt lists only what was
   actually deleted (a **Forgot** row with **Undo**), and a fact you just forgot
   isn't re-saved when the chat closes.
+- Recall is a selection once memory grows large, so Bean is told when facts
+  were left out and can search the rest, then forget what it finds. That works
+  only for the owner, in typed desktop chats (not off the record or linked to a
+  Discord thread) and their own 1:1 DMs: looking everything up shouldn't be
+  open to a room.
 - Why synthesis instead of quoting: a single quoted sentence turns into
   fragments ("Done.", "OK"), and can't hold a correction turned into a rule, or
   a plan one person proposed and another accepted. Bean sees every speaker, so
@@ -102,7 +107,7 @@ Bean keeps the extraction explicit and the result on display:
 Memory is what Bean knows; **Seeds** are what Bean is *watching*. Seeds are the
 one follow-up list: Bean takes a quiet look at your recent conversations,
 memories and the results of sprouts you opted in, and keeps a short list (at
-most ten) of things worth following up — a loose end, a deadline coming up, a
+most ten awake) of things worth following up — a loose end, a deadline coming up, a
 pattern. Say "keep an eye on X" or "remind me about Y" in chat and Bean plants
 the seed right away, so open-ended follow-ups live where you can see them
 instead of in a skill's private notes. When one is worth saying out loud, Bean
@@ -118,6 +123,9 @@ The control is deliberately yours, not Bean's:
 - **Visible and reversible.** Home shows the current Seeds; you can mark one
   done, let it go, undo, or start a chat about it. Your action always beats
   Bean's own update.
+- **Not now isn't never.** Ask Bean, in Home or your own DM, to leave a Seed
+  until a day. It stays quiet about it until then (unless it's on that day's
+  schedule), and the snooze ending counts as news.
 - **Opt-in sources.** A sprout only feeds Bean's thinking if you tick "let Bean
   watch what this finds" on it, and only your own 1:1 DM can set that —
   a teammate's chat can't opt your sprouts in. A new result wakes Bean to look
