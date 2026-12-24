@@ -10,7 +10,7 @@ Once a plan is fixed — a set of steps, a schedule — the execution side can b
 handed off entirely and delivered reliably by the harness, without you in the
 loop for each run. Sprouts are what make that handoff real for Bean.
 
-## Three ways to start a sprout
+## Ways to start a sprout
 
 - **Fixed sprout** — runs on a schedule you set (cron-style), no other input
   needed.
@@ -22,6 +22,8 @@ loop for each run. Sprouts are what make that handoff real for Bean.
   predictable); new items either just notify you or are queued as to-dos for the
   pipeline. Watches aren't time-accurate — anything that must run at a set
   time is a scheduled sprout.
+- **After another sprout** — no clock of its own; it starts, or gets a to-do,
+  when another sprout's run finishes (see *Sprouts working together*).
 
 The to-do-driven kind is built for a specific shape of work: **queue during
 the day, execute at night.** Drop to-dos into the list while you're working,
@@ -72,6 +74,36 @@ can also **pick one of several paths** by name, and a few steps can run
 **continue** an earlier step's agent session instead of starting cold. The
 verdict is matched strictly, so an ambiguous answer fails rather than
 silently passing — an unattended run should stop and ask for you, not guess.
+
+## Sprouts working together
+
+Separate sprouts often depend on each other: don't deploy while the build is
+red, triage once the watcher has found something. Ad-hoc marker files did this
+with no expiry, no record of who wrote them and no way for you to overrule
+them, so it is now declared on the sprout.
+
+```mermaid
+flowchart LR
+  A[Sprout A] -- writes --> S[Shared signal]
+  S -- guards --> B[Sprout B]
+  A -- then: start or queue --> C[Sprout C]
+  Y[You] -- pin or override --> S
+```
+
+- **Signals** are small named values with an optional lifetime. A sprout may
+  only write the ones it declares, and you can pin one so your value holds
+  while automated reports wait behind it.
+- **Guards** hold a sprout while a signal is, or isn't, a given value. A held
+  sprout is shown as blocked rather than logged as a run, so checks don't push
+  real runs out of history; you can still run it anyway.
+- **Handoffs** let a finished run start another sprout or queue a to-do on it.
+  The to-do text is yours, never filled in from the run's output, and chains
+  are capped so two sprouts can't loop forever.
+- **Groups** can be paused together without editing any of the sprouts.
+
+In chat, Bean can only *propose* setting a signal or pausing a group: you
+confirm on a card, from the desktop or your own DM. Signal names and values
+stay out of shared channels.
 
 ## Status goes back to you
 
@@ -133,8 +165,9 @@ moves it to its next slot and says so in Home, pointing at *Run now* if you
 want that run anyway.
 
 An unattended run still needs an off switch. You can **stop** a running sprout
-from its bubble on the avatar or from the Sprouts panel; it cancels that
-sprout's live runs and leaves every other sprout alone. The in-flight step is
+from its bubble on the avatar, which ends just that run, or from the Sprouts
+panel, which cancels all of that sprout's live runs. Every other sprout is left
+alone. The in-flight step is
 killed, the run is recorded as failed ("Stopped by you at step N") with a
 resume footer, and nothing is delivered to sinks. Pending to-dos stay queued
 rather than being discarded, so disable the sprout if you want the queue held.

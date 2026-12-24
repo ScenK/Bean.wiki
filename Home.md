@@ -25,8 +25,8 @@ the architecture, meant to outlive any single implementation detail.
 - **[Notes](Notes)** — Bean's answer to chat archives: two-way, versioned
   notes you save a conversation into and later bring back, instead of a
   permanent thread archive (chat history is short-lived).
-- **[Sprouts](Sprouts)** — scheduled, to-do-driven, and watch-triggered
-  pipelines where each step picks its own harness/skill/model, context chains
+- **[Sprouts](Sprouts)** — scheduled, to-do-driven, watch-triggered, and
+  chained pipelines where each step picks its own harness/skill/model, context chains
   between steps, PASS/FAIL gates branch or loop, and results land back in your
   chat sinks.
 - **[Persona & Memory](Persona-and-Memory)** — tune Bean's name and tone, and
